@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="336" viewBox="0 0 700 168">
+<title>Oumarou Bola — PhD researcher in aerospace engineering at UC3M</title>
+<defs><linearGradient id="sky" x2="95%" y2="35%"><stop stop-color="#202329"/><stop offset=".65" stop-color="#54342b"/><stop offset="1" stop-color="#a54014"/></linearGradient></defs>
+<rect width="700" height="168" rx="6" fill="url(#sky)"/>
+<g transform="translate(0 18)">
+
+<g stroke="#ffca99" fill="none" opacity=".22"><path d="M0 128 Q220 104 350 140 T700 72"/><path d="M0 139 Q220 115 350 151 T700 83"/><path d="M0 150 Q220 126 350 162 T700 94"/><path d="M430 150 Q570 122 605 52 T700 7"/><path d="M462 150 Q580 122 615 52 T700 17"/></g>
+<path d="M40 126 C255 146 463 148 608 49" stroke="#ffae6c" stroke-width="2.2" fill="none"/><circle cx="40" cy="126" r="4" fill="#ffb982"/>
+<path d="M40 126 Q355 131 608 49" stroke="#ffddbd" stroke-dasharray="4 6" fill="none" opacity=".6"/>
+<path transform="translate(614 45) rotate(-35)" fill="#fff5e9" d="M24 0Q23 -3 16 -3L6 -3 -7 -21 -12 -21 -5 -3 -17 -2 -22 -8 -25 -8 -23 0 -25 8 -22 8 -17 2 -5 3 -12 21 -7 21 6 3 16 3Q23 3 24 0"/>
+</g>
+<g fill="white" font-family="Arial, Helvetica, sans-serif">
+<text x="35" y="37" font-family="monospace" font-size="11" font-weight="bold" letter-spacing="1.6" fill="#ffbd88">UC3M  /  AEROSPACE ENGINEERING</text>
+<text x="34" y="81" font-size="34" font-weight="bold" letter-spacing="-.8">Oumarou Bola</text>
+<text x="35" y="109" font-size="14">PhD researcher · Climate-optimal aviation · <tspan fill="#ffca99" font-weight="bold">SAF &amp; AI</tspan></text>
+</g></svg>
