@@ -5,31 +5,19 @@
 I’m a PhD researcher in aerospace engineering at **Universidad Carlos III de Madrid (UC3M)**. I study how airlines can reduce the climate impact of flights through **trajectory optimization** and the use of **sustainable aviation fuels (SAF)**. I’m also exploring how **AI** can speed up trajectory optimization for day-to-day flight planning.
 
 <p>
-  <a href="https://orcid.org/0009-0007-8395-2734"><img src="assets/orcid.svg" width="17" alt=""> ORCID 0009-0007-8395-2734</a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/oumarou-moussa-bola-684507217/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="17" alt=""> LinkedIn</a> &nbsp;·&nbsp;
-  <a href="mailto:moussabolaoumarou@gmail.com">✉ Email me</a> &nbsp;·&nbsp;
-  <img src="assets/website.svg" width="17" alt=""> Website &nbsp;
-  <img src="https://komarev.com/ghpvc/?username=Oumarou-Bola&label=Profile%20views&color=78D8F8&style=flat" alt="Profile views" height="20">
+  <a href="https://orcid.org/0009-0007-8395-2734"><img src="assets/orcid.svg" width="18" align="absmiddle" alt=""> ORCID 0009-0007-8395-2734</a> &nbsp;
+  <a href="https://www.linkedin.com/in/oumarou-moussa-bola-684507217/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="18" align="absmiddle" alt=""> LinkedIn</a> &nbsp;
+  <a href="mailto:moussabolaoumarou@gmail.com">✉ Email me</a> &nbsp;
+  <img src="assets/website.svg" width="18" align="absmiddle" alt=""> Website &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Oumarou-Bola&label=Profile%20views&color=78D8F8&style=flat" alt="Profile views" align="absmiddle" width="120">
 </p>
 
-> **Open to collaboration** in sustainable aviation, applied mathematics, optimization, control and AI. [Get in touch ↗](mailto:moussabolaoumarou@gmail.com)
+<a href="mailto:moussabolaoumarou@gmail.com"><img src="assets/collaboration.svg" width="100%" alt="Open to collaboration in sustainable aviation, applied mathematics, optimization, control and AI. Get in touch ↗"></a>
 
 **PhD supervisors**
 
-<table>
-  <tr>
-    <td width="50%" align="center">
-      <img src="assets/upc.svg" alt="UPC" width="36"><br>
-      <a href="https://scholar.google.com/citations?user=4-3lbhoAAAAJ"><b>Prof. Vicenç Puig Cayuela ↗</b></a><br>
-      Universitat Politècnica de Catalunya
-    </td>
-    <td width="50%" align="center">
-      <img src="assets/us.svg" alt="US" width="36"><br>
-      <a href="https://scholar.google.com/citations?user=9Yw2S0gAAAAJ"><b>Prof. José María Maestre Torreblanca ↗</b></a><br>
-      Universidad de Sevilla
-    </td>
-  </tr>
-</table>
+<a href="https://scholar.google.com/citations?user=4-3lbhoAAAAJ"><img width="322" src="assets/upc-supervisor.svg" alt="Prof. Vicenç Puig Cayuela — Universitat Politècnica de Catalunya"></a>
+<a href="https://scholar.google.com/citations?user=9Yw2S0gAAAAJ"><img width="322" src="assets/us-supervisor.svg" alt="Prof. José María Maestre Torreblanca — Universidad de Sevilla"></a>
 
 ## ✈️ Selected projects
 
@@ -50,8 +38,11 @@ I’m a PhD researcher in aerospace engineering at **Universidad Carlos III de M
 
 ## 🎓 Education
 
-- **2024 · MSc in Mathematics** — [University of Cape Town](https://www.uct.ac.za/) · AIMS South Africa
-- **2023 · MEng in Aeronautics** — [University College of Aviation and Technology](https://esat.ens.tn/index.php)
+<samp>2024</samp> &nbsp; **MSc in Mathematics**<br>
+&emsp;&emsp;&emsp; [University of Cape Town](https://www.uct.ac.za/) · AIMS South Africa
+
+<samp>2023</samp> &nbsp; **MEng in Aeronautics**<br>
+&emsp;&emsp;&emsp; [University College of Aviation and Technology](https://esat.ens.tn/index.php)
 
 <details>
 <summary>Exchange and earlier education</summary>
@@ -63,20 +54,24 @@ I’m a PhD researcher in aerospace engineering at **Universidad Carlos III de M
 
 ## 🛠️ Technologies & tools
 
-<p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" alt="LaTeX" title="LaTeX" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="Debian" title="Debian" width="40" height="40">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">
-  <img src="assets/aws.svg" alt="AWS" title="AWS" width="40" height="40">
-</p>
+<table>
+  <tr>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="36" height="36" alt=""><br><sub>Python</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="36" height="36" alt=""><br><sub>MATLAB</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="36" height="36" alt=""><br><sub>C</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="36" height="36" alt=""><br><sub>Arduino</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="36" height="36" alt=""><br><sub>Java</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="36" height="36" alt=""><br><sub>HTML5</sub></td>
+  </tr>
+  <tr>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="36" height="36" alt=""><br><sub>Git</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="36" height="36" alt=""><br><sub>VS Code</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="36" height="36" alt=""><br><sub>LaTeX</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" width="36" height="36" alt=""><br><sub>Debian</sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="36" height="36" alt=""><br><sub>Docker</sub></td>
+    <td align="center" width="112"><img src="assets/aws.svg" width="36" height="36" alt=""><br><sub>AWS</sub></td>
+  </tr>
+</table>
 
 ## 🌍 Entrepreneurship
 

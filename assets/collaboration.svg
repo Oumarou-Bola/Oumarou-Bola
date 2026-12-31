@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="660" height="59" viewBox="0 0 660 59" font-family="Arial, Helvetica, sans-serif">
+  <style>
+    .link { fill: #0969da }
+    .sub { fill: #59636e }
+    @media (prefers-color-scheme: dark) {
+      .link { fill: #58a6ff }
+      .sub { fill: #acb7c3 }
+    }
+  </style>
+  <style>
+    .bg { fill: #fff7f1 }
+    .title { fill: #923807 }
+    .body { fill: #1f2328 }
+    @media (prefers-color-scheme: dark) {
+      .bg { fill: #30231d }
+      .title { fill: #ffba86 }
+      .body { fill: #f0f6fc }
+    }
+  </style>
+  <rect width="660" height="59" class="bg"/>
+  <rect width="3" height="59" fill="#c8642b"/>
+  <g font-size="14" class="body">
+    <text x="16" y="23"><tspan class="title" font-weight="bold">Open to collaboration</tspan> in sustainable aviation, applied mathematics, optimization,</text>
+    <text x="16" y="44">control and AI. <tspan class="link" text-decoration="underline">Get in touch ↗</tspan></text>
+  </g>
+</svg>
