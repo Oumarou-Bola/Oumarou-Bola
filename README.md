@@ -1,151 +1,96 @@
-<!-- Profile Header -->
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2,DA70D6&height=200&section=header&text=Hi%20there!%20I'm%20Oumarou%20👋&fontColor=ffffff&fontSize=40&animation=fadeIn" />
+<img src="assets/flight.svg" width="100%" alt="Oumarou Bola — PhD researcher at UC3M · Aerospace engineering · Climate-optimal aviation · SAF &amp; AI">
+
+## About Me
+
+I’m a PhD researcher in aerospace engineering at **Universidad Carlos III de Madrid (UC3M)**. I study how airlines can reduce the climate impact of flights through **trajectory optimization** and the use of **sustainable aviation fuels (SAF)**. I’m also exploring how **AI** can speed up trajectory optimization for day-to-day flight planning.
+
+<p>
+  <a href="https://orcid.org/0009-0007-8395-2734"><img src="assets/orcid.svg" width="17" alt=""> ORCID 0009-0007-8395-2734</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/oumarou-moussa-bola-684507217/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="17" alt=""> LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:moussabolaoumarou@gmail.com">✉ Email me</a> &nbsp;·&nbsp;
+  <img src="assets/website.svg" width="17" alt=""> Website &nbsp;
+  <img src="https://komarev.com/ghpvc/?username=Oumarou-Bola&label=Profile%20views&color=78D8F8&style=flat" alt="Profile views" height="20">
 </p>
 
+> **Open to collaboration** in sustainable aviation, applied mathematics, optimization, control and AI. [Get in touch ↗](mailto:moussabolaoumarou@gmail.com)
+
+**PhD supervisors**
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <img src="assets/upc.svg" alt="UPC" width="36"><br>
+      <a href="https://scholar.google.com/citations?user=4-3lbhoAAAAJ"><b>Prof. Vicenç Puig Cayuela ↗</b></a><br>
+      Universitat Politècnica de Catalunya
+    </td>
+    <td width="50%" align="center">
+      <img src="assets/us.svg" alt="US" width="36"><br>
+      <a href="https://scholar.google.com/citations?user=9Yw2S0gAAAAJ"><b>Prof. José María Maestre Torreblanca ↗</b></a><br>
+      Universidad de Sevilla
+    </td>
+  </tr>
+</table>
+
+## ✈️ Selected projects
+
+- [Aircraft behavior under complex loads](https://github.com/Oumarou-Bola/Study-Of-Aircraft-Behavior-Project)
+- [Cost optimization in transportation networks](https://github.com/Oumarou-Bola/Oumarou-AIMS-Project-Repository)
+- [Radar model for detection and ranging](https://github.com/Oumarou-Bola/Design-Of-Radar-Model-for-Detection-And-Ranging)
+
+<details>
+<summary>More engineering projects</summary>
+
+- AI for aircraft flight control systems
+- Design of a firefighting drone
+- Aerodynamic analysis of the NACA 4412 airfoil
+- Airfoil generation using the Joukowski transformation
+- Finite element analysis of a steady-state thermal problem
+
+</details>
+
+## 🎓 Education
+
+- **2024 · MSc in Mathematics** — [University of Cape Town](https://www.uct.ac.za/) · AIMS South Africa
+- **2023 · MEng in Aeronautics** — [University College of Aviation and Technology](https://esat.ens.tn/index.php)
+
+<details>
+<summary>Exchange and earlier education</summary>
+
+- Erasmus+ exchange at [ETSIAE, Universidad Politécnica de Madrid](https://www.upm.es/) (2023)
+- Lycée d’Excellence de Niamey
+
+</details>
+
+## 🛠️ Technologies & tools
+
 <p align="center">
-  <b> PhD Researcher @ UC3M | Climate-Optimal Aviation | SAF & AI | Co-founder Dogonei SA
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" alt="C" title="C" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" alt="Java" title="Java" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" alt="LaTeX" title="LaTeX" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" alt="Debian" title="Debian" width="40" height="40">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" title="Docker" width="40" height="40">
+  <img src="assets/aws.svg" alt="AWS" title="AWS" width="40" height="40">
 </p>
 
+## 🌍 Entrepreneurship
+
+I co-founded **Dogonei SA**, a technology-driven **B2B2C logistics startup** in West Africa.
+
+## 📊 GitHub activity
+
 <p align="center">
-  🚀Passionate about Abstract and computational mathematics, Optimal Control, Programming, and AI Applications in Aerospace.
+  <img src="https://stats-rho-wheat.vercel.app/api?username=Oumarou-Bola&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=30" width="56%" alt="GitHub statistics">
+  <img src="https://stats-rho-wheat.vercel.app/api/top-langs/?username=Oumarou-Bola&layout=compact&theme=tokyonight&cache_seconds=30" width="41%" alt="Most used languages">
 </p>
-
----
-## 👨‍💻 About Me
-
-- Currently a research Assistant in Aerospace Engineering at **UC3M**, working on **Sustainable Aviation Fuel Integrated with Aircraft Trajectory Optimization**.
-<!-- ✈️ Research in **Aircraft Trajectory Optimization** with **Sustainable Aviation Fuel** --> 
-- 👨‍💻 Co-founder of Dogonei SA, a tech-driven early stage logistics and innovation B2B2C startup in West Africa.
-- 📚 Alumni of **AIMS South Africa / [UCT](https://www.uct.ac.za/)**
-- 📚 Alumni of **[University College of Aviation and Technology](https://esat.ens.tn/index.php)** and **Erasmus+ Exchange** Student at **[ETSIAE-UPM](https://www.upm.es/)** , 2023  
-- 📚 Alumni of **Lycée d'Excellence de Niamey**  
-- 📫 Reach me at **moussabolaoumarou@gmail.com**
- <!-- 🧠 Strong interest in combining **machine learning** with **physics-based modeling** for smarter engineering solutions. -->
-  <!-- - 🧑🏽‍💼 Co-founder of **Taymako Foundation Niger** -->
-<div align="left">
-  <!-- <img src="https://profile-counter.glitch.me/raufurislam/count.svg?"  /> -->
-  <!-- <br/> -->
-  
-  <a href="https://www.linkedin.com/in/oumarou-moussa-bola-684507217/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=Blue" alt="LinkedIn Badge"/>
-  </a>
-  <img src="https://komarev.com/ghpvc/?username=Oumarou-Bola&label=Profile%20views&color=78D8F8&style=flat" width="140px" />
-</div>
-  <!-- <img src="https://komarev.com/ghpvc/?username=raufurislam&label=Profile%20views&color=78D8F8&style=for-the-badge" width="140px" /> -->
-
----
-
-## 🚀 Technologies & Tools
-
-<!-- <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" height="40"/>
- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" height="40"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40"/>
- <img 
-  src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" 
-  height="40" 
-  alt="VSCode"/>
- <img src="https://img.shields.io/badge/Simulink-FF6600?style=flat&logo=mathworks&logoColor=white" height="40" alt="Simulink"/>
-  <img src="https://cdn.simpleicons.org/proteus/00599C.svg" height="40" alt="Proteus"/>
- <img src="https://img.shields.io/badge/MikroC_PRO-00B8E6?style=flat&logo=mikroe&logoColor=white" height="40" alt="MikroC PRO"/>
-<!--  <img src="https://img.shields.io/badge/LaTeX-47A141?style=flat&logo=latex&logoColor=white" height="40" alt="LaTeX"/>
-  <!-- existing icons -->
-  
-  <!-- <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" height="40" alt="LaTeX"/>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/LaTeX.gif" height="30" alt="Animated LaTeX"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" height="40" alt="Debian"/>
-  <img src="https://raw.githubusercontent.com/ABSphreak/ABSphreak/master/gifs/linux.gif" height="30" alt="Animated Debian"/> -->
-
-<!--   <img src="https://cdn.simpleicons.org/googlenet/EA4335.svg" height="40" alt="GoogLeNet"/>
-  <img src="https://cdn.simpleicons.org/networkx/1488C6" height="40" alt="NetworkX"/>
-  <img src="https://cdn.simpleicons.org/moskito/009688" height="40" alt="Moskito"/> -->
-</p> 
-
 <p align="center">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/matlab/matlab-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/arduino/arduino-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/latex/latex-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/debian/debian-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="70"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" width="70"/>
-</p> 
-
-<!-- ## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Oumarou-Bola&show_icons=true&theme=tokyonight" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oumarou-Bola&layout=compact&theme=tokyonight" height="160"/>
-</p>   -->
-<!-- ## 📈 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Oumarou-Bola&show_icons=true&theme=tokyonight&count_private=true" height="160"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oumarou-Bola&layout=compact&theme=tokyonight" height="160"/>
-</p> -->
-
-
-
-## 📊 GitHub Stats
-
-<!--<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Oumarou-Bola&show_icons=true&theme=tokyonight&count_private=true" height="180"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Oumarou-Bola&layout=compact&theme=tokyonight" height="180"/>
+  <img src="https://streak-stats.demolab.com?user=Oumarou-Bola&theme=tokyonight&hide_border=false&cache_seconds=760" width="98%" alt="GitHub contribution streak">
 </p>
-
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Oumarou-Bola&theme=tokyonight" height="300"/>
-</p>
-
- GitHub Contribution Graph (requires third-party hosting)
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=OMB227&theme=tokyonight" height="250"/>
-</p> -->
-
-<p align="center">
-  <img src="https://stats-rho-wheat.vercel.app/api?username=Oumarou-Bola&show_icons=true&theme=tokyonight&count_private=true&cache_seconds=30" width="437"/>
-  <img src="https://stats-rho-wheat.vercel.app/api/top-langs/?username=Oumarou-Bola&layout=compact&theme=tokyonight&cache_seconds=30" width="320"/>  
-</p>
-
-<p align="center">
- <!--  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Oumarou-Bola&theme=tokyonight" width="765"/>-->
-<img src="https://streak-stats.demolab.com?user=Oumarou-Bola&theme=tokyonight&hide_border=false&cache_seconds=760" width="765"/>
-  
-<!-- <img src="https://streak-stats.demolab.com?user=Oumarou-Bola&theme=tokyonight&hide_border=false" width="765"/> -->
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Oumarou-Bola&theme=tokyonight" width="765"/>
-</p>
-<!-- Optional WakaTime badge if configured -->
-<!-- <p align="center">
-  <a href="https://wakatime.com/@OMB227">
-    <img src="https://wakatime.com/badge/user/YOUR_WAKATIME_USER_ID.svg" alt="WakaTime Badge"/>
-  </a>
-</p> -->
-
-## 🌍 Projects
-- 🔧 **Sustainable Aviation Fuel In Aircraft Trajectory Optimization**
-- 🔧 [Study of Aircraft Behavior Subjected to Complex Loads](https://github.com/Oumarou-Bola/Study-Of-Aircraft-Behavior-Project)
-- 🌐 Dogonei SA
-- 🧪 [Optimizing Cost in Transportation Networks](https://github.com/Oumarou-Bola/Oumarou-AIMS-Project-Repository)
-- 🔧 [Design-Of-Radar-Model-for-Detection-And-Ranging](https://github.com/Oumarou-Bola/Design-Of-Radar-Model-for-Detection-And-Ranging.git)
-- 🔧**Application of Artificial Intelligence to Aircraft Flight Control Systems**
-- 🔧**Study and Design Of a Drone for Firefighting Operations**
-- 🔧**Aerodynamic Study Of a NACA 4412 Airfoil**
-- 🔧**Study Of a Stationary Thermal Problem by Finite Element Method**
-- 🔧**Generation Of Airfoil by Joukowski Transformation**
-<!-- (https://dogonei.com) -->
----
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=8A2BE2,DA70D6&height=120&section=footer"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Oumarou-Bola&theme=tokyonight" width="98%" alt="GitHub contribution history">
 </p>
